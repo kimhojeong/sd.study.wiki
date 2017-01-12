@@ -1,6 +1,5 @@
-# web study
+# [[h1]] [[p]] tag
 
-***
-## git 명령어
-* [[저장소생성]]
-* [[버전만들기]]
+<h1>- <h6> 글씨 크기, block element
+
+<p> 단락글 사용시 pragraph
