@@ -1,11 +1,13 @@
 # [[h1]] [[p]] tag
 
-<h1>- <h6> 글씨 크기, 타이틀 , block element
+<h1>- <h6> 타이틀 , 큰제목, 소제목 ,block element
+
+h1 다음엔 반드시 h2가 와야함!
 
 <p> 단락글 사용시 pragraph
 
 
-`<body>
+```<body>
     <!-- h2~h6 -->
     <h1>hello word</h1>
     <h2>hello word</h2>
@@ -23,4 +25,4 @@
 
 </body>
 </html>
-`
+```
