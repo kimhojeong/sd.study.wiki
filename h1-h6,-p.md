@@ -7,7 +7,8 @@ h1 다음엔 반드시 h2가 와야함!
 <p> 단락글 사용시 pragraph
 
 
-```<body>
+```
+<body>
     <!-- h2~h6 -->
     <h1>hello word</h1>
     <h2>hello word</h2>
