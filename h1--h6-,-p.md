@@ -1,5 +1,6 @@
-# [[h1]]- [[h6]]  [[p]]
 
-h1- h6  타이틀. 폰트크기
+# [[h1]] [[p]] tag
 
-p 단락 구분 pragraph
+<h1>- <h6> 글씨 크기, 타이틀 , block element
+
+<p> 단락글 사용시 pragraph
