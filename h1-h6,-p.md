@@ -4,7 +4,7 @@
 
 h1 다음엔 반드시 h2가 와야함!
 
-<p> 단락글 사용시 pragraph
+<p> 단락글 사용시 paragraph
 
 
 ```
