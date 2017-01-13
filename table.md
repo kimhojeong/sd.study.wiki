@@ -1,7 +1,7 @@
 **scope**-청각장애인들을 위한 태그 (table 을 읽어줄때 th부분을 읽어준뒤 td내용을 읽어줌)
-<th scope="col">월</th>
+```<th scope="col">월</th>
 
-<th scope="row">월</th>
+<th scope="row">월</th>```
 
 th ,가있는곳에만 사용하기
 
