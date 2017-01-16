@@ -1,6 +1,4 @@
 HTML5 Input Types
-HTML5 added several new input types:
-
 color
 date
 datetime
