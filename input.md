@@ -1,17 +1,17 @@
 ```HTML5 Input Types
-color
-date
-datetime
-datetime-local
-email
-month
-number
-range
-search
-tel
-time
-url
-week```
+1.color
+2.date
+3.datetime
+4.datetime-local
+5.email
+6.month
+7.number
+8.range
+9.search
+10.tel
+11.time
+12.url
+13.week```
 
 ```
 <!DOCTYPE html>
