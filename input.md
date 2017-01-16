@@ -1,4 +1,4 @@
-HTML5 Input Types
+```HTML5 Input Types
 color
 date
 datetime
@@ -11,7 +11,7 @@ search
 tel
 time
 url
-week
+week```
 
 ```
 <!DOCTYPE html>
