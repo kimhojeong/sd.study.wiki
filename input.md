@@ -1,3 +1,20 @@
+HTML5 Input Types
+HTML5 added several new input types:
+
+color
+date
+datetime
+datetime-local
+email
+month
+number
+range
+search
+tel
+time
+url
+week
+
 ```
 <!DOCTYPE html>
 <html>
@@ -62,4 +79,4 @@
 
   </body>
 </html>
-```
+``
