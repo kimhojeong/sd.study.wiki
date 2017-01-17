@@ -1,4 +1,5 @@
-```<!DOCTYPE html>
+```
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -14,4 +15,5 @@
     <area shape="rect" coords="" href="#" alt="">
   </map>
 </body>
-</html>```
+</html>
+```
