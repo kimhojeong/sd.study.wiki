@@ -2,7 +2,7 @@
 
 * ```&nbsp ```공백
 * ```&ldquo; 앞"```
-* &rdquo; 뒤"
-* &lt;  < 수학less than
-* &gt;  > greater than
-* &amp;  &
+* ```&rdquo; 뒤"```
+* ```&lt;  < 수학less than```
+* ```&gt;  > greater than```
+* ```&amp;  &```
