@@ -1,3 +1,13 @@
+target="_blank" 다른 페이지에서 열림
+
+../ 한폴더 위로 올라가서 찾을때(현재위치 확인)
+
+<img src="../images/koala.jpg" alt="나무에 매달려있는 코알라(대체텍스트-사진설명)" />
+1.alt필수- 장애인들을 위한 사진설명
+
+2.image 사진 width 값만 넣어도 자동으로 높이값 지정
+
+
 ```
 <!DOCTYPE html>
 <html lang="en">
