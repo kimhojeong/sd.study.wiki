@@ -1,3 +1,4 @@
+```
 1.사용 site- axure
                -알마인드(브레인스토밍)
                - xtensio(페르소나)
@@ -24,3 +25,4 @@
 1. http://www.entitycode.com 기호설명
 
 14.http://fmbip.com/ 사이트 호환성검사
+```
