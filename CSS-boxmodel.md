@@ -1,3 +1,6 @@
+auto는 부모의 값이다.
+부모위치에서 auto로 지정됨
+
 ```
 <!DOCTYPE html>
 <html>
